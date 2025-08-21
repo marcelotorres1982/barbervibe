@@ -1,9 +1,7 @@
 💈 BarberVibe - Sistema de Agendamentos para Barbearias
 <div align="center">
-Mostrar Imagem
-Mostrar Imagem
-Mostrar Imagem
-Mostrar Imagem
+<img width="1913" height="996" alt="tela1" src="https://github.com/user-attachments/assets/b9910b82-98ad-4dfe-99ab-074b52b741e5" />
+
 🚀 Sistema moderno e intuitivo para gerenciar agendamentos de barbearias
 📋 Funcionalidades • 🛠️ Instalação • 🎯 Como Usar • 📸 Screenshots • 🤝 Contribuição
 </div>
@@ -57,17 +55,21 @@ pip (gerenciador de pacotes do Python)
 
 Clone o repositório
 
-bashgit clone https://github.com/seu-usuario/barbervibe.git
+```bash
+git clone https://github.com/seu-usuario/barbervibe.git
 cd barbervibe
+```
 
 Instale as dependências
 
-bashpip install streamlit
-
+```bash
+pip install streamlit
+```
 Execute o aplicativo
 
-bashstreamlit run barbervibe.py
-
+```bash
+streamlit run barbervibe.py
+```
 Acesse no navegador
 
 http://localhost:8501
@@ -102,10 +104,19 @@ Comece criando seus primeiros agendamentos!
 <div align="center">
 🏠 Tela Principal
 Interface limpa e moderna com navegação intuitiva
+    
+<img width="1914" height="988" alt="tela2" src="https://github.com/user-attachments/assets/03d769d2-9752-4815-b70c-71762ac4200f" />
+
 📅 Agendamento
 Seleção de data visual e horários organizados
+
+<img width="1914" height="984" alt="tela3" src="https://github.com/user-attachments/assets/3868f337-c2c6-46e6-bc90-966b7f905184" />
+
 📋 Visualização
 Lista completa de agendamentos com detalhes
+
+<img width="1913" height="990" alt="tela4" src="https://github.com/user-attachments/assets/2f61eb82-ca4f-4a93-8b5c-9d4394bbc9ca" />
+
 </div>
 
 📂 Estrutura do Projeto
@@ -173,9 +184,9 @@ Este projeto está sob a licença MIT. Veja o arquivo LICENSE para mais detalhes
 Seu Nome
 
 🌐 Website: seusite.com
-📧 Email: seu.email@exemplo.com
-💼 LinkedIn: @seulinkedin
-🐙 GitHub: @seugithub
+📧 Email: marcelotorres1982@gmail.com
+💼 LinkedIn: https://www.linkedin.com/in/marcelo-t-554b8045/
+🐙 GitHub: https://github.com/marcelotorres1982
 
 
 🙏 Agradecimentos
@@ -189,14 +200,14 @@ Seu Nome
 <div align="center">
 ⭐ Se este projeto te ajudou, considere dar uma estrela!
 Feito com ❤️ e muito ☕ por [Seu Nome]
-Mostrar Imagem
+
 </div>
 
 📞 Suporte
 Precisa de ajuda? Entre em contato:
 
 💬 Issues: GitHub Issues
-📧 Email: suporte@barbervibe.com
+📧 Email: marcelotorres1982@gmail.com
 💭 Discussões: GitHub Discussions
 
 
